@@ -1,5 +1,5 @@
 print("Welcome to the Rollercoaster")
-height = int(input("Whats your height?"))
+height = int(input("Whats your height in cms?"))
 
 if height >=120:
     print("you can ride the rollercoaster")
